@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.xlsx
+*.zip
+*.pdf
+~$*
+.env*
+runs/
+dist/
+*.log
+.DS_Store
