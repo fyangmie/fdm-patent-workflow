@@ -13,7 +13,7 @@
 
 ## 1. 安装
 
-需要仓库读取权限。已配置 GitHub 凭据的同事可用以下命令。也可在 GitHub 选择 Code → Download ZIP，解压后在项目根目录打开终端。
+无需登录 GitHub 即可克隆仓库。也可在 GitHub 选择 Code → Download ZIP，解压后在项目根目录打开终端。
 
 ```bash
 git clone https://github.com/fyangmie/fdm-patent-workflow.git
@@ -88,4 +88,4 @@ python workflow.py report runs/tpu-feed
 - `templates/` 是空模板，`examples/` 是固定示例，`runs/` 是本机任务，默认由 Git 忽略。
 - `python -m unittest discover -s tests -v` 可离线执行回归测试。
 - [v1.0.0 发行页](https://github.com/fyangmie/fdm-patent-workflow/releases/tag/v1.0.0) 提供历史案例与校验文件。工具维护者如保有原始交付包，可运行 `python tools/release_case.py 原始包.zip dist/fdm-case-20261224.zip` 重新整理该快照。
-- 仓库为私有。负责人在 Settings → Collaborators 中授予指定 GitHub 账号访问权限后，同事才可读取仓库和发行附件。
+- 仓库和发行附件均公开可读。提交前请检查是否含有内部资料、凭据或尚未公开的项目数据。
